@@ -1,0 +1,26 @@
+# Executable files
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Code::Blocks
+bin/
+obj/
+
+# Dev-C++
+*.layout
+*.dev
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
